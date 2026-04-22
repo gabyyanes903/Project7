@@ -1,0 +1,81 @@
+.create-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 10px 30px;
+  text-align: center;
+  color: white;
+}
+
+.create-img {
+  width: 40%;
+  max-width: 300px;
+  margin-bottom: 10px;
+}
+
+.create-container h1 {
+  font-size: 42px;
+  margin: 10px 0 20px 0;
+}
+
+.create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  font-size: 22px;
+}
+
+.create-form label {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.create-form input[type="text"],
+.create-form input[type="number"] {
+  width: 100%;
+  padding: 14px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #111;
+  color: white;
+}
+
+.options-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.option {
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.option.selected {
+  background: #ff4df0;
+  border-color: #ff4df0;
+  color: black;
+}
+
+input[type="submit"] {
+  margin-top: 20px;
+  padding: 16px;
+  font-size: 22px;
+  border-radius: 10px;
+  background: #ff4df0;
+  color: black;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+input[type="submit"]:hover {
+  background: #ff7df5;
+}

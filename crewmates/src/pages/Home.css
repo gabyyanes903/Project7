@@ -1,0 +1,32 @@
+.home-container {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.home-container h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.home-container p {
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+
+.home-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.crewmates-img {
+  width: 60%;
+  max-width: 600px;
+}
+
+.ufo-img {
+  width: 40%;
+  max-width: 300px;
+}

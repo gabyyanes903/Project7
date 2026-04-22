@@ -1,0 +1,26 @@
+.card {
+  display: block;
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  color: white;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.card h2 {
+    color: white;
+    margin-bottom: 10px;
+
+}
+
+.card:hover {
+  border-color: #ff4df0;
+  transform: translateY(-4px);
+}
+
+.card-attributes p {
+  margin: 6px 0;
+  font-size: 18px;
+}

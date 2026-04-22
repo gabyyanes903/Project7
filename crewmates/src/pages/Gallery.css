@@ -1,0 +1,47 @@
+.gallery {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+}
+
+.gallery h1 {
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+
+.empty-state {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.empty-state p {
+  font-size: 28px;
+  margin: 0;
+}
+
+.create-btn {
+  padding: 14px 28px;
+  font-size: 20px;
+  border-radius: 10px;
+  background: #ff4df0;
+  color: black;
+  text-decoration: none;
+  border: none;
+  transition: 0.2s;
+}
+
+.create-btn:hover {
+  background: #ff7df5;
+}
+
+.gallery-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+}

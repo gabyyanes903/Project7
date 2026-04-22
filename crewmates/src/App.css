@@ -1,0 +1,15 @@
+.app-container {
+  display: flex;
+  height: 100vh;        
+  background: #000;     
+  color: white;
+  font-family: Avenir, "Century Gothic", sans-serif;
+}
+
+.page-container {
+  flex: 1;
+  padding: 40px;
+  background: #000;    
+  overflow-y: auto;     
+  box-sizing: border-box;
+}

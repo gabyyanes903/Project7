@@ -1,0 +1,85 @@
+.detail-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+  background: #000;
+}
+
+.detail-container h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.detail-img {
+  width: 180px;
+  margin: 0 auto 25px auto;
+  display: block;
+  opacity: 0.9;
+}
+
+.detail-card {
+  background: #111;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #333;
+  font-size: 24px;
+}
+
+.detail-card p {
+  margin: 12px 0;
+}
+
+.warning {
+  margin-top: 20px;
+  color: white;
+  font-size: 22px;
+}
+
+.detail-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.edit-btn,
+.back-btn {
+  padding: 14px 24px;
+  font-size: 20px;
+  border-radius: 10px;
+  background: #ff4df0;
+  color: black;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.edit-btn:hover,
+.back-btn:hover {
+  background: #ff7df5;
+}
+
+.delete-btn {
+  padding: 14px 24px;
+  font-size: 20px;
+  border-radius: 10px;
+  background: #ff2d2d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ff5c5c;
+}
+
+.slow-warning {
+  margin-top: 20px;
+  color: white; 
+  font-size: 22px;
+}
